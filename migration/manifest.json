@@ -121,8 +121,8 @@
         "scripts/office/freeform_walls.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
-      "retries": 0,
+      "status": "done",
+      "retries": 1,
       "last_error": null,
       "order": 6
     },
