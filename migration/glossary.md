@@ -61,6 +61,10 @@ Amaç: tüm dosyalar arasında **%100 isim, tip, namespace ve mimari tutarlılı
 - Hiçbir dosyada Godot API ismi (`Godot.*`, `GD.Print`, `PackedScene`, `Node3D`, `res://`) bırakılmaz.
 - Yarım bırakılmış `// TODO: implement`, `NotImplementedException` veya başka dosyanın yerine uydurma stub sınıf tanımlamak **KESİNLİKLE YASAK**.
 - **`public static class` YASAK** (diğer dosyalar referans/değişken olarak tutabilsin diye normal `public class` + `static` metotlar kullan).
+- **`const` sadece ilkel tipler (`int`, `double`, `string`, `bool`) için kullanılır.** `Dictionary`, `List`, `Vector2`, `Vector3` ve diziler için **daima `public static readonly`** kullan.
+- **`RefCounted` kalıtımı YASAK** (`public class Foo : RefCounted` yazma, sadece `public class Foo`).
+- **`res://` yolları YASAK** (`res://data/x.json` → `"Data/x.json"`, `res://assets/x.glb` → `"Art/x.glb"`, `preload("res://...")` satırlarını sil ve doğrudan C# sınıfını çağır).
+- GDScript `Color(...)` için `Core/` içinde `SaaSGame.Core.ColorRgba(r, g, b, a)` kullan.
 - GDScript `dict.get(key, default)` için `SaaSGame.Core.DictExtensions` hazır: `dict.GetOrDefault(key, def)`, `dict.GetInt(key, def)`, `dict.GetDouble(key, def)`, `dict.GetBool(key, def)`, `dict.GetString(key, def)`, `dict.GetDict(key)`, `dict.GetList(key)`.
 - `Dictionary<string, object>` içinde `int` anahtar kullanma; gerekirse `key.ToString()` veya `Dictionary<int, object>` kullan.
 - `menu_071 → menu_080` kalıtım zinciri **alttan üste** çevrilir (`super.foo()` → `base.Foo()`).

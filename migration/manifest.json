@@ -22,9 +22,9 @@
   "files": [
     {
       "source": "scripts/office/desk_personals.gd",
-      "layer": "core_office",
-      "phase": 2,
-      "target": "UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs",
+      "layer": "office",
+      "phase": 5,
+      "target": "UnityProject/Assets/Scripts/Office/DeskPersonals.cs",
       "extends": "RefCounted",
       "class_name": null,
       "uses_scene_api": false,
@@ -32,9 +32,9 @@
       "line_count": 79,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "ent/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(110,37): error CS0246: The type or namespace name 'H' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(110,75): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(10,61): error CS0133: The expression being assigned to 'DeskPersonals.ANCHORS' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(17,41): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(18,40): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(8,34): error CS0246: The type or namespace name 'RefCounted' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(17,23): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(18,23): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(20,34): error CS0246: The type or namespace name 'H' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(110,37): error CS0246: The type or namespace name 'H' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(110,75): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(10,61): error CS0133: The expression being assigned to 'DeskPersonals.ANCHORS' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(17,41): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/DeskPersonals.cs(18,40): error CS0246: The type or namespace name 'Color' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    9 Error(s)\n\nTime Elapsed 00:00:00.86\n\n",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 1
     },
     {
@@ -49,9 +49,9 @@
       "line_count": 41,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(8,65): error CS0133: The expression being assigned to 'EquipmentCatalog.SERVER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(15,63): error CS0133: The expression being assigned to 'EquipmentCatalog.RACK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(21,65): error CS0133: The expression being assigned to 'EquipmentCatalog.COOLER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(27,66): error CS0133: The expression being assigned to 'EquipmentCatalog.NETWORK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(8,65): error CS0133: The expression being assigned to 'EquipmentCatalog.SERVER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(15,63): error CS0133: The expression being assigned to 'EquipmentCatalog.RACK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(21,65): error CS0133: The expression being assigned to 'EquipmentCatalog.COOLER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(27,66): error CS0133: The expression being assigned to 'EquipmentCatalog.NETWORK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    4 Error(s)\n\nTime Elapsed 00:00:00.78\n\n",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 2
     },
     {
@@ -83,9 +83,9 @@
       "line_count": 446,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "Forbidden token `res://` found. Remove it and implement properly (use non-static `public class` with static methods).",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 4
     },
     {
@@ -102,9 +102,9 @@
         "scripts/office/freeform_walls.gd"
       ],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "Forbidden token `res://` found. Remove it and implement properly (use non-static `public class` with static methods).",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 5
     },
     {
