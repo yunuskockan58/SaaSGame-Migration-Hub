@@ -138,9 +138,9 @@
       "line_count": 38,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
-      "retries": 0,
-      "last_error": null,
+      "status": "blocked",
+      "retries": 3,
+      "last_error": "/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CustomerLifecycle.cs(69,119): error CS1061: 'Dictionary<string, object>' does not contain a definition for 'GetOrDefault' and no accessible extension method 'GetOrDefault' accepting a first argument of type 'Dictionary<string, object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CustomerLifecycle.cs(69,119): error CS1061: 'Dictionary<string, object>' does not contain a definition for 'GetOrDefault' and no accessible extension method 'GetOrDefault' accepting a first argument of type 'Dictionary<string, object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.81\n\n",
       "order": 7
     },
     {
