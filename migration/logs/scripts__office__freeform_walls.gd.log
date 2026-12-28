@@ -1,1 +1,22 @@
-Forbidden token `res://` found. Remove it and implement properly (use non-static `public class` with static methods).
+ace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(668,80): error CS0246: The type or namespace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(668,23): error CS0246: The type or namespace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+
+Build FAILED.
+
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(156,42): error CS0246: The type or namespace name 'Vector3' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(156,57): error CS0246: The type or namespace name 'Vector2' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(189,48): error CS0246: The type or namespace name 'Vector3' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(189,63): error CS0246: The type or namespace name 'Vector2' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(223,50): error CS0246: The type or namespace name 'Vector3' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(223,70): error CS0246: The type or namespace name 'Vector3' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(223,88): error CS0246: The type or namespace name 'Vector2' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(359,24): error CS0246: The type or namespace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(635,94): error CS0246: The type or namespace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(668,80): error CS0246: The type or namespace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/FreeformWalls.cs(668,23): error CS0246: The type or namespace name 'Rect2i' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+    0 Warning(s)
+    11 Error(s)
+
+Time Elapsed 00:00:00.79
+
