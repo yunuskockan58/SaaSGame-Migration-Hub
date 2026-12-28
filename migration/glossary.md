@@ -1,0 +1,63 @@
+# GDScript → Unity 6 / C# Sabit Dönüşüm Sözlüğü (Glossary)
+
+Bu kurallar Colab orkestratöründe her LLM çağrısının `system` prompt'una sabitlenir.
+Amaç: tüm dosyalar arasında **%100 isim, tip, namespace ve mimari tutarlılık** sağlamaktır.
+
+## 1. İsimlendirme Kuralları
+
+| GDScript | C# | Örnek |
+|---|---|---|
+| `snake_case` dosya adı | `PascalCase` sınıf ve dosya adı | `bank_loans.gd` → `BankLoans.cs` |
+| `snake_case` metot adı | `PascalCase` metot adı | `calc_interest()` → `CalcInterest()` |
+| `snake_case` public değişken | `PascalCase` property/alan | `max_limit` → `MaxLimit` |
+| `_snake_case` private değişken | `_camelCase` private alan | `_last_tick` → `_lastTick` |
+| `CONSTANT_NAME` | `PascalCase` `const` veya `static readonly` | `MAX_SLOTS` → `MaxSlots` |
+
+## 2. Namespace & Katman Eşleşmeleri
+
+| Layer (`manifest.json`) | Hedef Klasör | Namespace | UnityEngine |
+|---|---|---|---|
+| `sim` (56) | `UnityProject/Assets/Scripts/Core/Sim/` | `SaaSGame.Core.Sim` | **YASAK** |
+| `core_office` (15) | `UnityProject/Assets/Scripts/Core/Office/` | `SaaSGame.Core.Office` | **YASAK** |
+| `office` (11) | `UnityProject/Assets/Scripts/Office/` | `SaaSGame.Office` | Serbest (`SaaSGame.Adapters` kullan) |
+| `ui` (52) | `UnityProject/Assets/Scripts/UI/` | `SaaSGame.UI` | Serbest (`SaaSGame.Adapters` kullan) |
+| `qa` (12) | `UnityProject/Assets/Scripts/QA/` | `SaaSGame.QA` | Serbest |
+| `tests` (174) | `dotnet/Tests/` | `SaaSGame.Tests` | **YASAK** (xUnit) |
+
+## 3. Tip Eşleşmeleri (`Core/` — Unity Bağımsız Saf C#)
+
+| GDScript | C# (`SaaSGame.Core`) | Not |
+|---|---|---|
+| `int` | `int` veya `long` | Büyük/ekonomi sayaçlarında `long` |
+| `float` | `double` | Simülasyon/para hesabında `double` |
+| `bool` / `String` | `bool` / `string` | |
+| `Array` / `Array[T]` | `List<object>` / `List<T>` | |
+| `Dictionary` | `Dictionary<string, object>` | `Newtonsoft.Json` uyumlu |
+| `Vector2` / `Vector2i` | `System.Numerics.Vector2` / `SaaSGame.Core.Int2` | `CoreRuntime.cs` içinde hazır |
+| `Vector3` / `Vector3i` | `System.Numerics.Vector3` / `SaaSGame.Core.Int3` | `CoreRuntime.cs` içinde hazır |
+| `Callable` | `Action` / `Func<...>` | |
+| `signal foo(x)` | `public event Action<T> Foo;` | `.emit(x)` → `Foo?.Invoke(x)` |
+| `RefCounted` | Normal C# sınıfı | Base class gerekmez |
+
+## 4. Godot API → Hazır Yardımcı Eşleşmeleri
+
+| Godot 4 API | `Core/` (`SaaSGame.Core`) | `Office/` / `UI/` (`SaaSGame.Adapters`) |
+|---|---|---|
+| `FileAccess.open` / `get_as_text` | `System.IO.File.ReadAllText` | `JsonLoader.ReadText()` |
+| `JSON.parse_string` / `stringify` | `JsonHelper.ParseDict` / `Stringify` | `JsonLoader.Load<T>()` |
+| `DirAccess` | `System.IO.Directory` | `System.IO.Directory` |
+| `print()` | `LogAdapter.Info()` | `Debug.Log()` |
+| `push_warning()` | `LogAdapter.Warn()` | `Debug.LogWarning()` |
+| `push_error()` | `LogAdapter.Error()` | `Debug.LogError()` |
+| `randf()` / `randi_range()` | `SeededRandom` | `SeededRandom` |
+| `clamp()` / `lerp()` / `snapped()` | `MathHelpers.*` | `Mathf.*` |
+| `Node3D` / `StandardMaterial3D` | *(Kullanılmaz)* | `NodeHelpers.*` / `MonoBehaviour` |
+| `Control` / `Label` / `Button` | *(Kullanılmaz)* | `UiHelpers.*` / `RectTransform` / `TMP_Text` |
+| `ResourceLoader.load("*.glb")` | *(Kullanılmaz)* | `AssetLoader.LoadGlbAsync(...)` (glTFast) |
+
+## 5. Kesin Yasaklar
+
+- `using UnityEngine;` ifadesi `UnityProject/Assets/Scripts/Core/` ve `dotnet/Tests/` içinde **KESİNLİKLE YASAK**.
+- Hiçbir dosyada Godot API ismi (`Godot.*`, `GD.Print`, `PackedScene`, `Node3D`, `res://`) bırakılmaz.
+- Yarım bırakılmış `// TODO: implement` veya stub metot gövdesi kabul edilmez.
+- `menu_071 → menu_080` kalıtım zinciri **alttan üste** çevrilir (`super.foo()` → `base.Foo()`).
