@@ -502,9 +502,9 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
-      "retries": 0,
-      "last_error": null,
+      "status": "blocked",
+      "retries": 2,
+      "last_error": "/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/LiveHardware.cs(77,99): error CS0246: The type or namespace name 'Vector3' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/LiveHardware.cs(77,99): error CS0246: The type or namespace name 'Vector3' could not be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.77\n\n",
       "cycle_warning": true,
       "order": 26
     },
