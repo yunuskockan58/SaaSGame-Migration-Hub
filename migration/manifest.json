@@ -121,8 +121,8 @@
         "scripts/office/freeform_walls.gd"
       ],
       "cross_phase_deps": [],
-      "status": "done",
-      "retries": 1,
+      "status": "pending",
+      "retries": 0,
       "last_error": null,
       "order": 6
     },
@@ -138,9 +138,9 @@
       "line_count": 38,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CustomerLifecycle.cs(69,119): error CS1061: 'Dictionary<string, object>' does not contain a definition for 'GetOrDefault' and no accessible extension method 'GetOrDefault' accepting a first argument of type 'Dictionary<string, object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CustomerLifecycle.cs(69,119): error CS1061: 'Dictionary<string, object>' does not contain a definition for 'GetOrDefault' and no accessible extension method 'GetOrDefault' accepting a first argument of type 'Dictionary<string, object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.81\n\n",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 7
     },
     {
@@ -174,9 +174,9 @@
         "scripts/sim/guided_staff.gd"
       ],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CompanyGoal.cs(8,45): error CS0723: Cannot declare a variable of static type 'GuidedStaff' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CompanyGoal.cs(8,45): error CS0723: Cannot declare a variable of static type 'GuidedStaff' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.76\n\n",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 9
     },
     {
@@ -193,9 +193,9 @@
         "scripts/sim/guided_staff.gd"
       ],
       "cross_phase_deps": [],
-      "status": "blocked",
-      "retries": 3,
-      "last_error": "189): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(158,85): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(160,69): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(160,133): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(160,192): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(103,74): error CS0266: Cannot implicitly convert type 'object' to 'bool'. An explicit conversion exists (are you missing a cast?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(103,99): error CS0266: Cannot implicitly convert type 'object' to 'bool'. An explicit conversion exists (are you missing a cast?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(137,43): error CS1061: 'List<object>' does not contain a definition for 'IsList' and no accessible extension method 'IsList' accepting a first argument of type 'List<object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(154,47): error CS1061: 'List<object>' does not contain a definition for 'IsList' and no accessible extension method 'IsList' accepting a first argument of type 'List<object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(157,65): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(157,127): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(157,189): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(158,85): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(160,69): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(160,133): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/GrowthContracts.cs(160,192): error CS1503: Argument 1: cannot convert from 'int' to 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    11 Error(s)\n\nTime Elapsed 00:00:00.78\n\n",
+      "status": "pending",
+      "retries": 0,
+      "last_error": null,
       "order": 10
     },
     {

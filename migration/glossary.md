@@ -55,9 +55,12 @@ Amaç: tüm dosyalar arasında **%100 isim, tip, namespace ve mimari tutarlılı
 | `Control` / `Label` / `Button` | *(Kullanılmaz)* | `UiHelpers.*` / `RectTransform` / `TMP_Text` |
 | `ResourceLoader.load("*.glb")` | *(Kullanılmaz)* | `AssetLoader.LoadGlbAsync(...)` (glTFast) |
 
-## 5. Kesin Yasaklar
+## 5. Kesin Yasaklar & Kalite Kuralları
 
 - `using UnityEngine;` ifadesi `UnityProject/Assets/Scripts/Core/` ve `dotnet/Tests/` içinde **KESİNLİKLE YASAK**.
 - Hiçbir dosyada Godot API ismi (`Godot.*`, `GD.Print`, `PackedScene`, `Node3D`, `res://`) bırakılmaz.
-- Yarım bırakılmış `// TODO: implement` veya stub metot gövdesi kabul edilmez.
+- Yarım bırakılmış `// TODO: implement`, `NotImplementedException` veya başka dosyanın yerine uydurma stub sınıf tanımlamak **KESİNLİKLE YASAK**.
+- **`public static class` YASAK** (diğer dosyalar referans/değişken olarak tutabilsin diye normal `public class` + `static` metotlar kullan).
+- GDScript `dict.get(key, default)` için `SaaSGame.Core.DictExtensions` hazır: `dict.GetOrDefault(key, def)`, `dict.GetInt(key, def)`, `dict.GetDouble(key, def)`, `dict.GetBool(key, def)`, `dict.GetString(key, def)`, `dict.GetDict(key)`, `dict.GetList(key)`.
+- `Dictionary<string, object>` içinde `int` anahtar kullanma; gerekirse `key.ToString()` veya `Dictionary<int, object>` kullan.
 - `menu_071 → menu_080` kalıtım zinciri **alttan üste** çevrilir (`super.foo()` → `base.Foo()`).
