@@ -1,0 +1,20 @@
+ error CS1929: 'object' does not contain a definition for 'GetString' and the best extension method overload 'DictExtensions.GetString(Dictionary<string, object>, string, string)' requires a receiver of type 'System.Collections.Generic.Dictionary<string, object>' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(167,96): error CS1929: 'object' does not contain a definition for 'GetString' and the best extension method overload 'DictExtensions.GetString(Dictionary<string, object>, string, string)' requires a receiver of type 'System.Collections.Generic.Dictionary<string, object>' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+
+Build FAILED.
+
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(27,60): error CS1061: 'Dictionary<string, object>' does not contain a definition for 'Duplicate' and no accessible extension method 'Duplicate' accepting a first argument of type 'Dictionary<string, object>' could be found (are you missing a using directive or an assembly reference?) [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(43,57): error CS1955: Non-invocable member 'Dictionary<string, object>.Values' cannot be used like a method. [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(60,51): error CS1955: Non-invocable member 'Dictionary<string, object>.Keys' cannot be used like a method. [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(67,60): error CS1955: Non-invocable member 'Dictionary<string, object>.Keys' cannot be used like a method. [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(91,32): error CS0103: The name 'Hiring' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(99,50): error CS1955: Non-invocable member 'Dictionary<string, object>.Values' cannot be used like a method. [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(103,37): error CS1955: Non-invocable member 'Dictionary<string, object>.Values' cannot be used like a method. [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(167,21): error CS1929: 'object' does not contain a definition for 'GetString' and the best extension method overload 'DictExtensions.GetString(Dictionary<string, object>, string, string)' requires a receiver of type 'System.Collections.Generic.Dictionary<string, object>' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(167,48): error CS1929: 'object' does not contain a definition for 'GetString' and the best extension method overload 'DictExtensions.GetString(Dictionary<string, object>, string, string)' requires a receiver of type 'System.Collections.Generic.Dictionary<string, object>' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HybridDesk.cs(167,96): error CS1929: 'object' does not contain a definition for 'GetString' and the best extension method overload 'DictExtensions.GetString(Dictionary<string, object>, string, string)' requires a receiver of type 'System.Collections.Generic.Dictionary<string, object>' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+    0 Warning(s)
+    10 Error(s)
+
+Time Elapsed 00:00:00.80
+
