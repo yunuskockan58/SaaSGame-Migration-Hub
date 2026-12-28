@@ -83,9 +83,9 @@
       "line_count": 446,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
-      "retries": 0,
-      "last_error": null,
+      "status": "blocked",
+      "retries": 3,
+      "last_error": "Forbidden token `res://` found. Remove it and implement properly (use non-static `public class` with static methods).",
       "order": 4
     },
     {
