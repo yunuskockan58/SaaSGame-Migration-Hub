@@ -1,0 +1,16 @@
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(8,65): error CS0133: The expression being assigned to 'EquipmentCatalog.SERVER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(15,63): error CS0133: The expression being assigned to 'EquipmentCatalog.RACK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(21,65): error CS0133: The expression being assigned to 'EquipmentCatalog.COOLER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(27,66): error CS0133: The expression being assigned to 'EquipmentCatalog.NETWORK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+
+Build FAILED.
+
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(8,65): error CS0133: The expression being assigned to 'EquipmentCatalog.SERVER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(15,63): error CS0133: The expression being assigned to 'EquipmentCatalog.RACK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(21,65): error CS0133: The expression being assigned to 'EquipmentCatalog.COOLER' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/EquipmentCatalog.cs(27,66): error CS0133: The expression being assigned to 'EquipmentCatalog.NETWORK' must be constant [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+    0 Warning(s)
+    4 Error(s)
+
+Time Elapsed 00:00:00.78
+
