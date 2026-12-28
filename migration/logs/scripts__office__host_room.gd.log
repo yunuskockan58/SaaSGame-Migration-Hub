@@ -1,0 +1,25 @@
+CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(115,20): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(115,58): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(129,48): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(172,17): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(184,45): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(234,67): error CS0019: Operator '!=' cannot be applied to operands of type 'int' and 'object' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(241,26): warning CS0252: Possible unintended reference comparison; to get a value comparison, cast the left hand side to type 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+
+Build FAILED.
+
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(241,26): warning CS0252: Possible unintended reference comparison; to get a value comparison, cast the left hand side to type 'string' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(87,22): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(110,20): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(115,20): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(115,58): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(129,48): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(172,17): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(184,45): error CS0103: The name 'PhysicalPlant' does not exist in the current context [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+/content/migration_work/target/UnityProject/Assets/Scripts/Core/Office/HostRoom.cs(234,67): error CS0019: Operator '!=' cannot be applied to operands of type 'int' and 'object' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]
+    1 Warning(s)
+    8 Error(s)
+
+Time Elapsed 00:00:00.81
+
