@@ -174,9 +174,9 @@
         "scripts/sim/guided_staff.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
-      "retries": 0,
-      "last_error": null,
+      "status": "blocked",
+      "retries": 3,
+      "last_error": "/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CompanyGoal.cs(8,45): error CS0723: Cannot declare a variable of static type 'GuidedStaff' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n\nBuild FAILED.\n\n/content/migration_work/target/UnityProject/Assets/Scripts/Core/Sim/CompanyGoal.cs(8,45): error CS0723: Cannot declare a variable of static type 'GuidedStaff' [/content/migration_work/target/dotnet/SaaSGame.Core.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.76\n\n",
       "order": 9
     },
     {
