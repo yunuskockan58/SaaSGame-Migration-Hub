@@ -615,7 +615,7 @@
         "scripts/sim/hiring.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "translated",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
