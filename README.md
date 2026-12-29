@@ -25,10 +25,12 @@ Tüm 320 dosyayı tek seferde çalıştırmak yerine **10'lu partiler (`MAX_TOTA
 - `migration/glossary.md`: `const` sadece ilkel tiplerde (`Dictionary`/`List` için `public static readonly`), `public static class` yasak, `: RefCounted` yasak, `NotImplementedException` / uydurma stub yasak.
 - `colab/run_batch_10.py`: Zararsız `res://` yollarını otomatik `Data/` / `Art/` olarak temizler.
 
-### Güncel Durum (2026-12-28 Akşam)
-- **`done` (2):** `scripts/sim/guided_staff.gd`, `scripts/office/floor_tiles.gd`
-- **`blocked` (0):** Önceki 4 test hatası (`desk_personals.gd`, `equipment_catalog.gd`, `equipment_rules.gd`, `freeform_walls.gd`) ve 3 eski `sim` hatası düzeltilip yeniden `pending` yapıldı (`desk_personals.gd` → `office` katmanına taşındı).
-- **`pending` (318):** 10'lu partilerle devam etmeye hazır!
+### Güncel Durum (2026-12-29 Sabah — A100 40 GB + Issue Takibi)
+- **Aktif GPU / Model:** Google Colab **A100 (40 GB)** + **`Qwen/Qwen2.5-Coder-32B-Instruct-AWQ`** (`--max-model-len 32768`, `--gpu-memory-utilization 0.92`, `max_out = 12288`).
+- **`done` (3):** `scripts/office/equipment_catalog.gd`, `scripts/office/floor_tiles.gd`, `scripts/sim/guided_staff.gd`
+- **`blocked` (0):** Önceki 9 takılan dosya `pending` durumuna çekildi.
+- **`pending` (317):** `core_office` (12), `sim` (55), `office` (12), `ui` (52), `qa` (12), `tests` (174).
+- **Aktif Runner:** `colab/run_day_shift.py` (`MODEL_ID`, `MAX_CTX`, `ONLY_LAYER`, `MAX_FILES` env değişkenlerini destekler; tüm takip [GitHub Issues](https://github.com/yunuskockan58/SaaSGame-Migration-Hub/issues) #1–#24 üzerinden yapılır).
 
 ---
 

@@ -11,6 +11,7 @@ applies deterministic C# cleanup, pushes every file to GitHub, and runs a full
 from __future__ import annotations
 
 import json
+import os
 import re
 import subprocess
 import time
@@ -39,10 +40,12 @@ glossary = (hub / 'migration' / 'glossary.md').read_text(encoding='utf-8')
 manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
 contracts = json.loads(contracts_path.read_text(encoding='utf-8'))
 
-MODEL_ID = 'Qwen/Qwen2.5-Coder-14B-Instruct-AWQ'
-MAX_CTX = 16384
-MAX_HOURS = 7.5  # Soft stop before 16:00 so final git push completes cleanly
-LAYER_ORDER = ['core_office', 'sim', 'office', 'ui', 'qa', 'tests']
+MODEL_ID = os.environ.get('MODEL_ID', 'Qwen/Qwen2.5-Coder-32B-Instruct-AWQ')
+MAX_CTX = int(os.environ.get('MAX_CTX', '32768'))
+MAX_HOURS = float(os.environ.get('MAX_HOURS', '7.5'))  # Soft stop so final git push completes cleanly
+ONLY_LAYER = os.environ.get('ONLY_LAYER', '').strip() or None
+MAX_FILES = int(os.environ.get('MAX_FILES', '0'))  # 0 = unlimited
+LAYER_ORDER = [ONLY_LAYER] if ONLY_LAYER else ['core_office', 'sim', 'office', 'ui', 'qa', 'tests']
 
 
 def extract_and_clean_csharp(text: str) -> str:
@@ -120,13 +123,13 @@ def translate_one(item: dict) -> bool:
         log_file.write_text(msg, encoding='utf-8')
         return False
 
-    max_out = max(1024, min(6144, MAX_CTX - 256 - est_in))
+    max_out = max(1024, min(12288, MAX_CTX - 512 - est_in))
     try:
         resp = client.chat.completions.create(
             model=MODEL_ID,
             temperature=0.0,
             max_tokens=max_out,
-            timeout=300,
+            timeout=600,
             messages=[
                 {'role': 'system', 'content': sys_msg},
                 {'role': 'user', 'content': user_prompt},
@@ -184,8 +187,8 @@ def main() -> None:
             continue
         print(f'\n=== KATMAN: {layer} ({len(layer_items)} bekleyen dosya) ===')
         for item in layer_items:
-            if time.time() >= deadline:
-                print(f'\n[SURE DOLDU] {MAX_HOURS} saat sinirina ulasildi.')
+            if time.time() >= deadline or (MAX_FILES > 0 and processed >= MAX_FILES):
+                print(f'\n[LIMIT] Sure veya MAX_FILES ({MAX_FILES}) sinirina ulasildi.')
                 break
             ft0 = time.time()
             print(f"[{item['order']}/320] {layer}: {item['source']} ({item['line_count']}L)...")
