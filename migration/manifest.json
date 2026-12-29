@@ -2422,7 +2422,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 106
@@ -2449,7 +2449,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 107
@@ -2470,7 +2470,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 108
@@ -2497,7 +2497,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 109
@@ -2523,7 +2523,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 110
@@ -2548,7 +2548,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 111
@@ -2575,7 +2575,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 112
@@ -2602,7 +2602,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 113
@@ -2628,7 +2628,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 114
@@ -2654,7 +2654,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 115
@@ -2681,7 +2681,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 116
