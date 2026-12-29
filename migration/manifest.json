@@ -338,7 +338,7 @@
       "line_count": 27,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 18
@@ -357,7 +357,7 @@
         "scripts/sim/staff_traits.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 19
@@ -376,7 +376,7 @@
         "scripts/sim/staff_traits.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 20
@@ -414,7 +414,7 @@
         "scripts/sim/guided_staff.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 22
@@ -637,7 +637,7 @@
         "scripts/sim/saas_subscribers.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -658,7 +658,7 @@
         "scripts/sim/finance_summary.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -678,7 +678,7 @@
         "scripts/sim/calendar_ledger.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -702,7 +702,7 @@
         "scripts/sim/starting_scenarios.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -727,7 +727,7 @@
         "scripts/sim/saas_subscribers.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -795,7 +795,7 @@
         "scripts/office/office_style.gd",
         "scripts/ui/founder_setup.gd"
       ],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -827,7 +827,7 @@
         "scripts/sim/vps_hosting.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
