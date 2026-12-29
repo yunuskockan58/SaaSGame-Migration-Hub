@@ -851,7 +851,7 @@
         "scripts/sim/staff_traits.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -873,7 +873,7 @@
         "scripts/sim/resilience_ops.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -894,7 +894,7 @@
         "scripts/sim/calendar_ledger.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -918,7 +918,7 @@
         "scripts/sim/resilience_ops.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -945,7 +945,7 @@
         "scripts/sim/resilience_ops.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -968,7 +968,7 @@
         "scripts/sim/company_milestones.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -988,7 +988,7 @@
         "scripts/sim/finance_summary.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1012,7 +1012,7 @@
         "scripts/sim/hiring.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1038,7 +1038,7 @@
         "scripts/sim/resilience_ops.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1061,7 +1061,7 @@
         "scripts/sim/rival_drama.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1105,7 +1105,7 @@
         "scripts/sim/starting_scenarios.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
