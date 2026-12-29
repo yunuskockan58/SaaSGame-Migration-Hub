@@ -5626,7 +5626,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 234
@@ -5643,7 +5643,7 @@
       "line_count": 70,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 235
@@ -5668,7 +5668,7 @@
         "scripts/sim/sustained_cycle.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 236
@@ -5688,7 +5688,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 237
@@ -5708,7 +5708,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 238
@@ -5727,7 +5727,7 @@
         "scripts/office/host_room.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 239
@@ -5751,7 +5751,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 240
@@ -5778,7 +5778,7 @@
         "scripts/sim/staff_expectations.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 241
@@ -5803,7 +5803,7 @@
         "scripts/qa/studio_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 242
@@ -5830,7 +5830,7 @@
         "scripts/sim/team_shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 243
@@ -5851,7 +5851,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 244
@@ -5885,7 +5885,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 245
@@ -5912,7 +5912,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 246
@@ -5933,7 +5933,7 @@
         "scripts/ui/main.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 247
@@ -5963,7 +5963,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 248
@@ -5984,7 +5984,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 249
@@ -6005,7 +6005,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 250
@@ -6030,7 +6030,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 251
@@ -6060,7 +6060,7 @@
         "tests/economy_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 252
@@ -6085,7 +6085,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 253
@@ -6107,7 +6107,7 @@
         "tests/test_multi_product_launch.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 254
@@ -6139,7 +6139,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 255
@@ -6162,7 +6162,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 256
@@ -6189,7 +6189,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 257
@@ -6214,7 +6214,7 @@
         "tests/night_calendar_ui.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 258
@@ -6234,7 +6234,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 259
@@ -6257,7 +6257,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 260
@@ -6279,7 +6279,7 @@
         "scripts/sim/shift.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 261
@@ -6306,7 +6306,7 @@
         "tests/economy_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 262
