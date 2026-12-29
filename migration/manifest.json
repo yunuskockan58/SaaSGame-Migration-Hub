@@ -2989,7 +2989,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 128
@@ -3015,7 +3015,7 @@
         "scripts/ui/hybrid_planner.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 129
@@ -3053,7 +3053,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 130
@@ -3310,7 +3310,7 @@
         "scripts/ui/subscriber_panel.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -3350,7 +3350,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -3386,7 +3386,7 @@
         "scripts/ui/notification_center.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -3411,7 +3411,7 @@
         "scripts/ui/datacenter_panel.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -3450,7 +3450,7 @@
         "scripts/ui/policies_panel.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -3584,7 +3584,7 @@
         "scripts/ui/vps_panel.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
