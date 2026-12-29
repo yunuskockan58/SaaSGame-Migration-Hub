@@ -50,3 +50,13 @@ To complete and close Issue `#24`:
 2. Open `SaaSGame-Unity/UnityProject/` in Unity 6 Editor and fix any Unity-layer (`Office/`, `UI/`, `QA/`) compiler errors until **0 Console Errors**.
 3. Create and wire `UnityProject/Assets/Scenes/Menu.unity` and `UnityProject/Assets/Scenes/Main.unity` and run the `1280×720` scene transition smoke test.
 4. Tag `v1.0-unity-migration` on both repositories and close Issue `#24`.
+
+## Final Unity 6 Verification (2026-12-29) — **PASSED**
+
+- **Unity 6 (`6000.6.10f1`) batchmode compile:** `UNITY_EXIT_CODE=0` — **0 C# compiler errors** across all 153 scripts (`SaaSGame-Unity` @ `53a0332`).
+- **`SaaSGame.Core` isolation:** `UnityProject/Assets/Scripts/Core/SaaSGame.Core.asmdef` (`noEngineReferences: true`) + `csc.rsp` (`-langversion:10`) + `.NET Standard 2.1` compatibility fixes.
+- **Scenes created & verified:** `Assets/Scenes/Menu.unity` (`Menu080`) and `Assets/Scenes/Main.unity` (`Main`), registered in `EditorBuildSettings.scenes` (`Assets/Editor/BuildMigrationScenes.cs`).
+- **Unity `Data/` path resolution:** Added `JsonHelper.ReadDataFile(...)` and updated 10 Core catalog loaders so both `dotnet test` and Unity 6 Editor load `Data/*.json` with zero exceptions.
+- **Re-verified `dotnet test`:** **246 / 246** passed (0 failed, 3 s).
+- **Release tag:** `v1.0-unity-migration` pushed on both `SaaSGame-Unity` (`5793b75`) and `SaaSGame-Migration-Hub`.
+- **GitHub Issues:** **24 / 24 closed** (`#1`–`#24`).
