@@ -1374,7 +1374,7 @@
         "scripts/sim/virtual_expo.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1394,7 +1394,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1416,7 +1416,7 @@
         "scripts/sim/hiring.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1438,7 +1438,7 @@
         "scripts/sim/product_portfolio.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1463,7 +1463,7 @@
         "scripts/sim/virtual_lab.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1483,7 +1483,7 @@
         "scripts/sim/calendar_ledger.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1504,7 +1504,7 @@
         "scripts/sim/virtual_lab.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1524,7 +1524,7 @@
         "scripts/office/host_room.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1544,7 +1544,7 @@
         "scripts/sim/cloud_datacenter.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1566,7 +1566,7 @@
         "scripts/sim/tech_evolution.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -1623,7 +1623,7 @@
       "cross_phase_deps": [
         "scripts/office/office_crew.gd"
       ],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
