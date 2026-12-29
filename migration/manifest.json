@@ -32,7 +32,7 @@
       "line_count": 79,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 1
@@ -1647,7 +1647,7 @@
       "line_count": 153,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 72
@@ -1673,7 +1673,7 @@
       "cross_phase_deps": [
         "scripts/ui/menu_style_071.gd"
       ],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 73
@@ -1696,7 +1696,7 @@
       "cross_phase_deps": [
         "scripts/ui/display_prefs.gd"
       ],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 74
@@ -1715,7 +1715,7 @@
       "line_count": 451,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 75
@@ -1740,7 +1740,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 76
@@ -1761,7 +1761,7 @@
       "line_count": 31,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 77
@@ -1784,7 +1784,7 @@
       "line_count": 250,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 78
@@ -1809,7 +1809,7 @@
         "scripts/office/studio_navigation.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 79
@@ -1831,7 +1831,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 80
@@ -1870,7 +1870,7 @@
         "scripts/sim/staff_traits.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 81
@@ -1903,7 +1903,7 @@
         "scripts/sim/cloud_datacenter.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 82
