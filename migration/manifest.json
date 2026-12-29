@@ -543,7 +543,7 @@
         "scripts/office/studio_navigation.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "translated",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
