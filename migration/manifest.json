@@ -3087,7 +3087,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 131
@@ -3114,7 +3114,7 @@
         "scripts/ui/menu_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 132
@@ -3139,7 +3139,7 @@
         "scripts/ui/menu_072.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 133
@@ -3162,7 +3162,7 @@
         "scripts/ui/menu_073.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 134
@@ -3186,7 +3186,7 @@
         "scripts/ui/menu_074.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 135
@@ -3209,7 +3209,7 @@
         "scripts/ui/menu_075.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 136
@@ -3233,7 +3233,7 @@
         "scripts/ui/menu_076.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 137
@@ -3257,7 +3257,7 @@
         "scripts/ui/menu_077.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 138
@@ -3284,7 +3284,7 @@
         "scripts/ui/menu_style_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 139
@@ -3519,7 +3519,7 @@
         "scripts/ui/workstation_menu.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
