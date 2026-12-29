@@ -83,7 +83,7 @@
       "line_count": 446,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 4
@@ -102,7 +102,7 @@
         "scripts/office/freeform_walls.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 5
@@ -395,7 +395,7 @@
         "scripts/sim/hiring.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 21
@@ -434,7 +434,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -455,7 +455,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -475,7 +475,7 @@
         "scripts/office/physical_plant.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -502,7 +502,7 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -522,7 +522,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -543,7 +543,7 @@
         "scripts/office/studio_navigation.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -563,7 +563,7 @@
         "scripts/office/studio_layout.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -589,7 +589,7 @@
         "scripts/sim/staff_traits.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
@@ -615,7 +615,7 @@
         "scripts/sim/hiring.gd"
       ],
       "cross_phase_deps": [],
-      "status": "translated",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "cycle_warning": true,
