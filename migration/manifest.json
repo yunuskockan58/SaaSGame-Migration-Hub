@@ -1922,7 +1922,7 @@
       "line_count": 133,
       "depends_on": [],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 83
@@ -1944,7 +1944,7 @@
         "scripts/sim/open_company_replay.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 84
@@ -1963,7 +1963,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 85
@@ -1982,7 +1982,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 86
@@ -2001,7 +2001,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 87
@@ -2020,7 +2020,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 88
@@ -2039,7 +2039,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 89
@@ -2065,7 +2065,7 @@
       "cross_phase_deps": [
         "tests/events113_driver.gd"
       ],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 90
@@ -2084,7 +2084,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 91
@@ -2106,7 +2106,7 @@
         "scripts/qa/office_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 92
@@ -2126,7 +2126,7 @@
         "scripts/qa/studio_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 93
@@ -2145,7 +2145,7 @@
         "scripts/qa/menu_qa_071.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 94
