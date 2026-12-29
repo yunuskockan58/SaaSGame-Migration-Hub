@@ -3605,7 +3605,7 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 147
@@ -3628,7 +3628,7 @@
         "scripts/qa/studio_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 148
@@ -3648,7 +3648,7 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 149
@@ -3667,7 +3667,7 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 150
@@ -3690,7 +3690,7 @@
         "tests/contract_board_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 151
@@ -3714,7 +3714,7 @@
         "tests/hr99_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 152
@@ -3739,7 +3739,7 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 153
@@ -3763,7 +3763,7 @@
         "tests/hybrid_office_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 154
@@ -3789,7 +3789,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 155
@@ -3815,7 +3815,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 156
@@ -3837,7 +3837,7 @@
         "tests/hybrid_office_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 157
@@ -3860,7 +3860,7 @@
         "tests/events113_driver.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 158
@@ -3885,7 +3885,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 159
@@ -3909,7 +3909,7 @@
         "tests/hr99_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 160
@@ -3933,7 +3933,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 161
@@ -3958,7 +3958,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 162
@@ -3983,7 +3983,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 163
@@ -4008,7 +4008,7 @@
         "scripts/sim/office_clock.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 164
@@ -4030,7 +4030,7 @@
         "scripts/ui/display_prefs.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 165
@@ -4054,7 +4054,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 166
@@ -4080,7 +4080,7 @@
         "tests/hr99_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 167
@@ -4105,7 +4105,7 @@
         "tests/onboarding_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 168
@@ -4129,7 +4129,7 @@
         "tests/onboarding_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 169
@@ -4155,7 +4155,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 170
@@ -4180,7 +4180,7 @@
         "tests/contract_board_ui_qa.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 171
@@ -4202,7 +4202,7 @@
         "tests/onboarding_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 172
@@ -4231,7 +4231,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 173
@@ -4252,7 +4252,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 174
@@ -4274,7 +4274,7 @@
         "tests/saas109_case.gd"
       ],
       "cross_phase_deps": [],
-      "status": "pending",
+      "status": "done",
       "retries": 0,
       "last_error": null,
       "order": 175
